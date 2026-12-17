@@ -1,0 +1,5 @@
+﻿id_incidencia,id_pedido,tipo_incidencia,descripcion,fecha_incidencia,monto_perdida
+1,5,Cancelacion,Pedido cancelado por el cliente,2026-12-15 16:21:42,20.0
+2,8,Retraso,Compensacion por entrega tardia,2026-12-15 16:21:42,15.0
+3,7,Devolucion,Devolucion parcial de productos,2026-12-15 16:21:42,10.0
+4,10,Otro,Dificultad de acceso a la direccion de entrega,2026-12-16 15:17:02,0.0

@@ -1,0 +1,5 @@
+﻿tipo_incidencia,cantidad_incidencias,perdida_total
+Cancelacion,1,20.0
+Devolucion,1,10.0
+Retraso,1,15.0
+Otro,1,0.0

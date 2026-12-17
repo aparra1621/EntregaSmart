@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EntregaSmart | Sistema de Gestion</title>
+
+    <link rel="stylesheet" href="/frontend/styles.css">
+</head>
+
+<body>
+
+    <!-- Menu lateral -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">ES</div>
+            <div>
+                <h2>EntregaSmart</h2>
+                <span>Gestion logistica</span>
+            </div>
+        </div>
+
+        <p class="menu-title">MENU PRINCIPAL</p>
+
+        <nav class="menu">
+
+            <button class="nav-link active" data-page="inicio">
+                <span>▦</span> Inicio
+            </button>
+
+            <button class="nav-link" data-page="clientes">
+                <span>♙</span> Clientes
+            </button>
+
+            <button class="nav-link" data-page="categorias">
+                <span>▤</span> Categorias
+            </button>
+
+            <button class="nav-link" data-page="productos">
+                <span>□</span> Productos
+            </button>
+
+            <button class="nav-link" data-page="pedidos">
+                <span>▧</span> Pedidos
+            </button>
+
+            <button class="nav-link" data-page="repartidores">
+                <span>♟</span> Repartidores
+            </button>
+
+            <button class="nav-link" data-page="entregas">
+                <span>➜</span> Entregas
+            </button>
+
+            <p class="menu-title">CONTROL Y SEGUIMIENTO</p>
+
+            <button class="nav-link" data-page="alertas">
+                <span>⚠</span> Alertas
+            </button>
+
+            <button class="nav-link" data-page="qr">
+                <span>▩</span> Codigos QR
+            </button>
+
+            <button class="nav-link" data-page="incidencias">
+                <span>!</span> Incidencias
+            </button>
+
+            <button class="nav-link" data-page="reportes">
+                <span>▥</span> Reportes
+            </button>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            EntregaSmart v1.0
+            <br>
+            Proyecto Base de Datos II
+        </div>
+
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <h1 id="page-title">Panel de control</h1>
+                <p id="page-subtitle">
+                    Sistema inteligente de pedidos y entregas
+                </p>
+            </div>
+
+            <div class="user-info">
+                <div class="avatar">AD</div>
+                <div>
+                    <strong>Administrador</strong>
+                    <small>Panel de gestion</small>
+                </div>
+            </div>
+
+        </header>
+
+        <div class="content">
+
+            <!-- Panel de inicio -->
+            <section id="inicio" class="page active">
+
+                <div class="welcome">
+                    <div>
+                        <h2>Bienvenido a EntregaSmart</h2>
+                        <p>
+                            Controla tus pedidos, monitorea las entregas
+                            y anticipa posibles retrasos.
+                        </p>
+                    </div>
+
+                    <span id="api-status" class="connection-status">
+                        Verificando conexion...
+                    </span>
+                </div>
+
+                <!-- Indicadores principales -->
+                <div class="stats-grid">
+
+                    <article class="stat-card blue">
+                        <div class="stat-icon">▧</div>
+                        <p>Pedidos totales</p>
+                        <h2 id="total-pedidos">--</h2>
+                        <small>Pedidos registrados</small>
+                    </article>
+
+                    <article class="stat-card green">
+                        <div class="stat-icon">✓</div>
+                        <p>Entregas completadas</p>
+                        <h2 id="total-entregados">--</h2>
+                        <small>Entregas exitosas</small>
+                    </article>
+
+                    <article class="stat-card orange">
+                        <div class="stat-icon">⚠</div>
+                        <p>Alertas pendientes</p>
+                        <h2 id="total-alertas">--</h2>
+                        <small>Requieren seguimiento</small>
+                    </article>
+
+                    <article class="stat-card red">
+                        <div class="stat-icon">$</div>
+                        <p>Perdidas economicas</p>
+                        <h2 id="total-perdidas">--</h2>
+                        <small>Incidencias registradas</small>
+                    </article>
+
+                </div>
+
+                <!-- Semaforo inteligente -->
+                <article class="panel">
+
+                    <div class="panel-header">
+                        <div>
+                            <h2>Semaforo inteligente de entregas</h2>
+                            <p>Seguimiento del cumplimiento de entregas</p>
+                        </div>
+
+                        <button id="btn-actualizar" class="btn-primary">
+                            Actualizar
+                        </button>
+                    </div>
+
+                    <div class="legend">
+                        <span><i class="dot green-dot"></i> A tiempo</span>
+                        <span><i class="dot yellow-dot"></i> En riesgo</span>
+                        <span><i class="dot red-dot"></i> Retrasado</span>
+                        <span><i class="dot blue-dot"></i> Entregado</span>
+                    </div>
+
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Pedido</th>
+                                    <th>Cliente</th>
+                                    <th>Repartidor</th>
+                                    <th>Fecha limite</th>
+                                    <th>Estado</th>
+                                    <th>Semaforo</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="tabla-semaforo">
+                                <tr>
+                                    <td colspan="6">
+                                        Cargando informacion...
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                </article>
+
+                <!-- Paneles inferiores -->
+                <div class="dashboard-grid">
+
+                    <article class="panel">
+                        <div class="panel-header">
+                            <h2>Estado de los pedidos</h2>
+                        </div>
+
+                        <div id="grafico-pedidos" class="chart-area">
+                            Cargando informacion...
+                        </div>
+                    </article>
+
+                    <article class="panel">
+                        <div class="panel-header">
+                            <h2>Perdidas economicas</h2>
+                        </div>
+
+                        <div id="grafico-perdidas" class="chart-area">
+                            Cargando informacion...
+                        </div>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- Modulos administrativos -->
+            <section id="clientes" class="page"></section>
+
+            <section id="categorias" class="page"></section>
+
+            <section id="productos" class="page"></section>
+
+            <section id="pedidos" class="page"></section>
+
+            <section id="repartidores" class="page"></section>
+
+            <section id="entregas" class="page"></section>
+
+            <section id="alertas" class="page"></section>
+
+            <section id="qr" class="page"></section>
+
+            <section id="incidencias" class="page"></section>
+
+            <section id="reportes" class="page"></section>
+
+        </div>
+
+        <footer class="footer">
+            EntregaSmart &copy; 2026 |
+            Sistema Inteligente de Pedidos y Entregas
+        </footer>
+
+    </main>
+
+    <!-- Ventana de formularios -->
+    <dialog id="modal" class="modal">
+
+        <div class="modal-header">
+            <h2 id="modal-title">Formulario</h2>
+            <button type="button" id="cerrar-modal">
+                &times;
+            </button>
+        </div>
+
+        <div id="modal-content"></div>
+
+    </dialog>
+
+    <!-- Notificaciones -->
+    <div id="toast" class="toast" role="status"></div>
+
+    <script src="/frontend/app.js"></script>
+
+</body>
+</html>

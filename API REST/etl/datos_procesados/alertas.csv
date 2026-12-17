@@ -1,0 +1,4 @@
+﻿id_alerta,id_entrega,tipo_alerta,mensaje,fecha_alerta,estado_alerta
+1,2,En riesgo,Pedido proximo a vencer su plazo de entrega,2026-12-15 16:21:42,Pendiente
+2,4,Retraso,Pedido ha superado el plazo establecido,2026-12-15 16:21:42,Pendiente
+3,3,En riesgo,Entrega proxima a vencer,2026-12-15 16:46:03,Pendiente

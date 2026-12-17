@@ -1,0 +1,11 @@
+﻿id_entrega,id_pedido,cliente,repartidor,direccion_entrega,fecha_limite,fecha_entrega,estado_entrega,horas_restantes,semaforo
+1,1,Carlos Mendoza,Pedro Castillo,La Chorrera,2026-12-14 16:21:42,2026-12-13 16:21:42,Entregado,-52.3833,ENTREGADO
+6,6,Carlos Mendoza,Daniel Lopez,La Chorrera,2026-12-18 16:21:42,,Pendiente,43.6,VERDE - A tiempo
+9,9,Carlos Mendoza,Pedro Castillo,La Chorrera,2026-12-16 16:43:50,2026-12-15 16:43:50,Entregado,-4.0167,ENTREGADO
+10,10,Carlos Mendoza,Pedro Castillo,"La Chorrera, Panama Oeste",2026-12-18 16:00:00,2026-12-16 15:26:04,Entregado,43.2333,ENTREGADO
+2,2,Maria Gonzalez,Miguel Perez,Arraijan,2026-12-15 20:21:42,2026-12-15 20:18:01,Entregado,-24.3833,ENTREGADO
+8,8,Maria Gonzalez,Pedro Castillo,Arraijan,2026-12-14 16:21:42,2026-12-15 04:21:42,Entregado,-52.3833,ENTREGADO
+3,3,Luis Rodriguez,Daniel Lopez,Panama Centro,2026-12-15 22:46:03,,Pendiente,-21.9833,ROJO - Retrasado
+7,7,Luis Rodriguez,Miguel Perez,Panama Centro,2026-12-12 16:21:42,2026-12-11 16:21:42,Entregado,-100.3833,ENTREGADO
+4,4,Ana Martinez,Pedro Castillo,San Miguelito,2026-12-15 10:21:42,,En reparto,-34.3833,ROJO - Retrasado
+5,5,Jose Herrera,Miguel Perez,Vista Alegre,2026-12-13 16:21:42,,Cancelado,-76.3833,CANCELADO

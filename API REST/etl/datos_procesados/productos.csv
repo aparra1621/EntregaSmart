@@ -1,0 +1,9 @@
+﻿id_producto,id_categoria,nombre,descripcion,precio
+1,1,Laptop Lenovo,Computadora portatil,550.0
+2,1,Laptop HP,Computadora portatil,650.0
+3,2,Mouse inalambrico,Accesorio USB,15.0
+4,2,Teclado mecanico,Teclado para computadora,45.0
+5,2,Audifonos,Audifonos Bluetooth,30.0
+6,3,Impresora Epson,Impresora multifuncional,180.0
+7,4,Router WiFi,Equipo de conectividad,60.0
+8,4,Cable de red,Cable Ethernet,10.0

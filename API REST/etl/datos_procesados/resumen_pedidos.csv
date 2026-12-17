@@ -1,0 +1,11 @@
+﻿id_pedido,cliente,fecha_pedido,estado_pedido,cantidad_productos,total_pedido
+1,Carlos Mendoza,2026-12-12 16:21:42,Entregado,3.0,580.0
+2,Maria Gonzalez,2026-12-13 16:21:42,Entregado,1.0,650.0
+3,Luis Rodriguez,2026-12-14 16:21:42,Pendiente,2.0,90.0
+4,Ana Martinez,2026-12-11 16:21:42,En reparto,1.0,180.0
+5,Jose Herrera,2026-12-10 16:21:42,Cancelado,3.0,90.0
+6,Carlos Mendoza,2026-12-14 16:21:42,Preparando,2.0,120.0
+7,Luis Rodriguez,2026-12-09 16:21:42,Entregado,5.0,50.0
+8,Maria Gonzalez,2026-12-13 16:21:42,Entregado,5.0,90.0
+9,Carlos Mendoza,2026-12-15 16:38:30,Entregado,2.0,30.0
+10,Carlos Mendoza,2026-12-16 15:13:25,Entregado,2.0,1100.0

@@ -1,0 +1,11 @@
+﻿id_entrega,id_pedido,id_repartidor,direccion_entrega,fecha_limite,fecha_entrega,estado_entrega,retraso_horas,cumplimiento
+1,1,1,La Chorrera,2026-12-14 16:21:42,2026-12-13 16:21:42,Entregado,0.0,A tiempo
+2,2,2,Arraijan,2026-12-15 20:21:42,2026-12-15 20:18:01,Entregado,0.0,A tiempo
+3,3,3,Panama Centro,2026-12-15 22:46:03,,Pendiente,,Sin completar
+4,4,1,San Miguelito,2026-12-15 10:21:42,,En reparto,,Sin completar
+5,5,2,Vista Alegre,2026-12-13 16:21:42,,Cancelado,,Cancelado
+6,6,3,La Chorrera,2026-12-18 16:21:42,,Pendiente,,Sin completar
+7,7,2,Panama Centro,2026-12-12 16:21:42,2026-12-11 16:21:42,Entregado,0.0,A tiempo
+8,8,1,Arraijan,2026-12-14 16:21:42,2026-12-15 04:21:42,Entregado,12.0,Con retraso
+9,9,1,La Chorrera,2026-12-16 16:43:50,2026-12-15 16:43:50,Entregado,0.0,A tiempo
+10,10,1,"La Chorrera, Panama Oeste",2026-12-18 16:00:00,2026-12-16 15:26:04,Entregado,0.0,A tiempo
